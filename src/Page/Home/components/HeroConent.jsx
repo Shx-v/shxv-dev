@@ -85,7 +85,8 @@ const HeroContent = () => {
           variants={slideInFromLeft(0.8)}
           sx={{
             color: "grey.400",
-            fontSize: 18,
+            fontSize: { xs: 12, md: 18 },
+            maxWidth: "80vw"
           }}
         >
           I&apos;m{" "}

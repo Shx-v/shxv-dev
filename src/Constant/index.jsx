@@ -204,13 +204,13 @@ export const Projects_Data = [
     pageLink: "https://movie-pedia-shxv.vercel.app/",
   },
   {
-    src: "/MoviePedia.png",
-    title: "MoviX: A movie browsing website",
+    src: "/CreativeCircuits.png",
+    title: "Creative Circuits",
     description:
-      "A ReactJS movie browsing website leveraging an API to showcase the latest movie suggestions and detailed information, providing users with a comprehensive cinematic experience.",
-    tags: ["ReactJS", "Redux"],
-    github: "https://github.com/Shx-v/MoviePage",
-    pageLink: "https://movie-pedia-shxv.vercel.app/",
+      "Creative Circuits showcases my electronic circuit designs built and simulated on Tinkercard, highlighting practical ideas, experimentation and hands-on learning.",
+    tags: ["ReactJS", "Material UI"],
+    github: "https://github.com/Shx-v/creative-circuits",
+    pageLink: "https://creative-circuits.onrender.com/",
   },
   {
     src: "/map-marker.png",

@@ -4,10 +4,13 @@ import Toolbar from "@mui/material/Toolbar";
 import Typography from "@mui/material/Typography";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
+import { useMediaQuery, useTheme } from "@mui/material";
 
 const Header = () => {
   const [visible, setVisible] = useState(true);
   const lastScrollY = useRef(0);
+  const theme = useTheme();
+  const smUp = useMediaQuery(theme.breakpoints.up("sm"));
 
   useEffect(() => {
     const handleScroll = () => {
@@ -56,58 +59,67 @@ const Header = () => {
         </Box>
 
         <Box display="flex" gap={2}>
-          <Button
-            color="inherit"
-            disableRipple
-            href="#about-me"
-            sx={{
-              textTransform: "none",
-              "&:hover": {
-                backgroundColor: "transparent",
-              },
-            }}
-          >
-            About
-          </Button>
-          <Button
-            color="inherit"
-            disableRipple
-            href="#projects"
-            sx={{
-              textTransform: "none",
-              "&:hover": {
-                backgroundColor: "transparent",
-              },
-            }}
-          >
-            Projects
-          </Button>
-          <Button
-            color="inherit"
-            disableRipple
-            href="#skills"
-            sx={{
-              textTransform: "none",
-              "&:hover": {
-                backgroundColor: "transparent",
-              },
-            }}
-          >
-            Skills
-          </Button>
-          <Button
-            color="inherit"
-            disableRipple
-            href="#connect"
-            sx={{
-              textTransform: "none",
-              "&:hover": {
-                backgroundColor: "transparent",
-              },
-            }}
-          >
-            Connect
-          </Button>
+          {smUp && (
+            <Button
+              color="inherit"
+              disableRipple
+              href="#about-me"
+              sx={{
+                textTransform: "none",
+                "&:hover": {
+                  backgroundColor: "transparent",
+                },
+              }}
+            >
+              About
+            </Button>
+          )}
+          {smUp && (
+            <Button
+              color="inherit"
+              disableRipple
+              href="#projects"
+              sx={{
+                textTransform: "none",
+                "&:hover": {
+                  backgroundColor: "transparent",
+                },
+              }}
+            >
+              Projects
+            </Button>
+          )}
+          {smUp && (
+            <Button
+              color="inherit"
+              disableRipple
+              href="#skills"
+              sx={{
+                textTransform: "none",
+                "&:hover": {
+                  backgroundColor: "transparent",
+                },
+              }}
+            >
+              Skills
+            </Button>
+          )}
+          {smUp && (
+            <Button
+              color="inherit"
+              disableRipple
+              href="#connect"
+              sx={{
+                textTransform: "none",
+                "&:hover": {
+                  backgroundColor: "transparent",
+                },
+              }}
+            >
+              Connect
+            </Button>
+          )}
+
           <Button
             variant="outlined"
             sx={{ borderRadius: "20px", textTransform: "none" }}

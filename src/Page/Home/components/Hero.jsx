@@ -9,7 +9,7 @@ const Hero = () => {
       sx={{
         position: "relative",
         width: "100%",
-        height: "100vh",
+        // height: "100vh",
         overflow: "hidden",
       }}
     >
@@ -22,9 +22,15 @@ const Hero = () => {
         playsInline
         sx={{
           position: "absolute",
-          top: "-300px",
+          top: { xs: "-145px", sm: "-105px", md: "-335px", lg: "-335px" },
           left: 0,
-          width: "100%",
+          width: {
+            xs: "100%",
+            sm: "100%",
+            md: "100%",
+            lg: "100%",
+            xl: "100%",
+          },
           height: "100%",
           objectFit: "cover",
           transform: "rotate(180deg)",
@@ -32,7 +38,7 @@ const Hero = () => {
           pointerEvents: "none",
         }}
       >
-        <source src="/blackhole.webm" type="video/webm" />
+        <Box component={"source"} src="/blackhole.webm" type="video/webm" />
       </Box>
 
       <Box
@@ -40,6 +46,7 @@ const Hero = () => {
           position: "relative",
           zIndex: 2,
           height: "100%",
+          width: "100%",
           display: "flex",
           flexDirection: "column",
         }}
