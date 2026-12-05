@@ -198,7 +198,7 @@ export const Projects_Data = [
     src: "/flowbolt-image.png",
     title: "Flowbolt: A project management platform",
     description:
-      "FlowBolt is a task & ticket management system designed to manage projects, tickets, workflows, and team collaboration with strong role-based access control along with a GenAI user guide.",
+    "FlowBolt is a task & ticket management system designed to manage projects, tickets, workflows, and team collaboration with strong role-based access control along with a GenAI user guide.",
     tags: ["ReactJS", "SpringBoot", "PostgreSQL", "Swagger", "llama3"],
     github: "https://github.com/Shx-v/MoviePage",
     pageLink: "https://movie-pedia-shxv.vercel.app/",
@@ -207,10 +207,20 @@ export const Projects_Data = [
     src: "/CreativeCircuits.png",
     title: "Creative Circuits",
     description:
-      "Creative Circuits showcases my electronic circuit designs built and simulated on Tinkercard, highlighting practical ideas, experimentation and hands-on learning.",
+    "Creative Circuits showcases my electronic circuit designs built and simulated on Tinkercard, highlighting practical ideas, experimentation and hands-on learning.",
     tags: ["ReactJS", "Material UI"],
     github: "https://github.com/Shx-v/creative-circuits",
     pageLink: "https://creative-circuits.onrender.com/",
+  },
+  {
+    src: "/architecture-bottleneck-simulator.png",
+    title: "Architecture Bottleneck Simulator: Visual system design load tester",
+    description:
+      "Design a system architecture by dragging API servers, load balancers, caches, databases, queues and workers onto a canvas, then run constant, ramp-up or spike traffic through it. A Go simulation engine models per-node capacity, reports throughput and latency percentiles, and pinpoints the bottleneck with suggestions to fix it.",
+    tags: ["React", "TypeScript", "React Flow", "Material UI", "Recharts", "Zustand", "Go", "Docker"],
+    github: "https://github.com/Shx-v/Architecture-bottleneck-simulator-fe",
+    githubBackend: "https://github.com/Shx-v/Architecture-bottleneck-simulator-be",
+    pageLink: "https://architecture-bottleneck-simulator-fe.onrender.com/",
   },
   {
     src: "/map-marker.png",

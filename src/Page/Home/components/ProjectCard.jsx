@@ -4,14 +4,15 @@ import Typography from "@mui/material/Typography";
 import IconButton from "@mui/material/IconButton";
 import Link from "@mui/material/Link";
 
-import { FaGithub, FaLink } from "react-icons/fa";
-import { Chip, Stack } from "@mui/material";
+import { FaGithub, FaLink, FaServer } from "react-icons/fa";
+import { Chip, Stack, Tooltip } from "@mui/material";
 
 const ProjectCard = ({
   src,
   title,
   description,
   github,
+  githubBackend,
   pageLink,
   tags = [],
 }) => {
@@ -64,11 +65,23 @@ const ProjectCard = ({
         )}
 
         {github && (
-          <Link href={github} target="_blank">
-            <IconButton color="primary">
-              <FaGithub />
-            </IconButton>
-          </Link>
+          <Tooltip title={githubBackend ? "Frontend code" : "Source code"}>
+            <Link href={github} target="_blank">
+              <IconButton color="primary">
+                <FaGithub />
+              </IconButton>
+            </Link>
+          </Tooltip>
+        )}
+
+        {githubBackend && (
+          <Tooltip title="Backend code">
+            <Link href={githubBackend} target="_blank">
+              <IconButton color="primary">
+                <FaServer />
+              </IconButton>
+            </Link>
+          </Tooltip>
         )}
       </Box>
     </Box>

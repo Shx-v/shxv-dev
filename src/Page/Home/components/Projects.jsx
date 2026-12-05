@@ -40,6 +40,7 @@ const Projects = () => {
               description={project.description}
               tags={project.tags}
               github={project.github}
+              githubBackend={project.githubBackend}
               pageLink={project.pageLink}
             />
           </Grid>
